@@ -1,0 +1,22 @@
+project_id = "robhaoyxtchyujnsrhjd"
+
+[api]
+enabled = true
+port = 54321
+schemas = ["public", "graphql_public"]
+extra_search_path = ["public", "extensions"]
+max_rows = 1000
+
+[auth]
+enabled = true
+port = 54320
+site_url = "http://localhost:3000"
+
+[db]
+port = 54322
+
+[functions.get-stock-prices]
+verify_jwt = false
+
+[functions.ai-stock-analysis]
+verify_jwt = false

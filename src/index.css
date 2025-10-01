@@ -1,0 +1,86 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* FIRE App Dark Theme - Financial Freedom Design System */
+    
+    /* Core Brand Colors - Black, White, Red */
+    --fire-black: 0 0% 5%;
+    --fire-black-light: 0 0% 8%;
+    --fire-white: 0 0% 98%;
+    --fire-red: 0 84% 60%;
+    --fire-red-dark: 0 70% 45%;
+    --fire-red-light: 0 84% 70%;
+    
+    /* Financial Data Colors */
+    --profit-green: 142 76% 36%;
+    --loss-red: 0 84% 60%;
+    --neutral-gray: 0 0% 45%;
+    
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(var(--fire-black)), hsl(var(--fire-black-light)));
+    --gradient-accent: linear-gradient(135deg, hsl(var(--fire-red-dark)), hsl(var(--fire-red)));
+    --gradient-card: linear-gradient(145deg, hsl(var(--fire-black-light)), hsl(var(--fire-black)));
+    
+    /* Shadows */
+    --shadow-card: 0 8px 32px -8px hsl(var(--fire-black) / 0.4);
+    --shadow-red-glow: 0 0 20px hsl(var(--fire-red) / 0.3);
+    
+    /* Always dark theme */
+    --background: var(--fire-black);
+    --foreground: var(--fire-white);
+
+    --card: var(--fire-black-light);
+    --card-foreground: var(--fire-white);
+
+    --popover: var(--fire-black-light);
+    --popover-foreground: var(--fire-white);
+
+    --primary: var(--fire-red);
+    --primary-foreground: var(--fire-white);
+
+    --secondary: var(--fire-black-light);
+    --secondary-foreground: var(--fire-white);
+
+    --muted: 0 0% 15%;
+    --muted-foreground: 0 0% 65%;
+
+    --accent: var(--fire-red);
+    --accent-foreground: var(--fire-white);
+
+    --destructive: var(--fire-red);
+    --destructive-foreground: var(--fire-white);
+
+    --border: 0 0% 20%;
+    --input: 0 0% 15%;
+    --ring: var(--fire-red);
+
+    --radius: 0.75rem;
+
+    /* Sidebar for financial navigation */
+    --sidebar-background: var(--fire-black);
+    --sidebar-foreground: var(--fire-white);
+    --sidebar-primary: var(--fire-red);
+    --sidebar-primary-foreground: var(--fire-white);
+    --sidebar-accent: var(--fire-black-light);
+    --sidebar-accent-foreground: var(--fire-white);
+    --sidebar-border: 0 0% 20%;
+    --sidebar-ring: var(--fire-red);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
